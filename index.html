@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 id="main-heading">Anjali's Portfolio</h1>
+    <button id="darkToggle"> Dark Mode</button>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p id="aboutText">Results-oriented software developer with practical 
+        expertise creating AI-based and full-stack applications. competent
+         with database systems like MongoDB and PostgreSQL as well as Java, 
+         Python, JavaScript, React.js, and Node.js. competent in creating 
+         interactive user interfaces, scalable backend systems, and RESTful
+          APIs, with a solid background in data structures and algorithms 
+          (300+ LeetCode challenges handled). devoted to developing
+           production-ready, modular, and clean solutions while always improving technical know-how.</p>
+    <button onclick="toggleAbout()">Show/Hide About</button>
+</section>
+
+<section class="slider">
+    <h2>Image Gallery</h2>
+    <img src="https://picsum.photos/600/300?1" class="slide active">
+    <img src="https://picsum.photos/600/300?2" class="slide">
+    <img src="https://picsum.photos/600/300?3" class="slide">
+    <br>
+    <button id="prevBtn">Previous</button>
+    <button id="nextBtn">Next</button>
+</section>
+
+<section>
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button id="addTaskBtn">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+
+<section>
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+        <input type="email" id="email" placeholder="Enter Email">
+        <small id="emailError" class="error"></small>
+
+        <textarea id="message" placeholder="Enter Message"></textarea>
+        <small id="messageError" class="error"></small>
+
+        <button type="submit">Send Message</button>
+        <p id="successMessage" class="success"></p>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
